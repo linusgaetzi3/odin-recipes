@@ -1,0 +1,38 @@
+body{
+    background: white;
+}
+#beschreibung-sushi{
+    padding: 12px;
+    margin: 10px;
+    background: lightblue;
+}
+#zutaten-sushi{
+    padding: 16px;
+    margin: 10px;
+    background: lightblue;
+    width: 200px;
+}
+#zutaten-füllung-sushi{
+    padding: 16px;
+    margin: 10px;
+    background: lightblue;
+    width: 220px;
+}
+#zubereitung-sushi{
+    padding: 16px;
+    margin: 10px;
+    background: lightblue;
+    width: 220px;
+}
+#schritte-sushi{
+    padding: 16px;
+    margin: 10px;
+    background: lightblue;
+}
+.formatierung_zutaten{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+.formatierung1{
+}
